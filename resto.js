@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", function() {
     const fundos = document.querySelectorAll(".cenario-bg");
 
     // =========================================
-    // LÓGICA DA TELA DE ENTRADA
+    // LÓGICA DA TELA DE ENTRAD
     // =========================================
     const telaEntrada = document.getElementById("tela-entrada");
     const btnEntrar = document.getElementById("btn-entrar");
